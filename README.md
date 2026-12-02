@@ -14,6 +14,8 @@
 
 ## 👨‍💻 Sobre mim
 
+<img src="assets/erick.jpg" alt="Foto de Erick de Paula" width="220" align="right" />
+
 ```javascript
 const erick = {
   localizacao: "Brasil 🇧🇷",
